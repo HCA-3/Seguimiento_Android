@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Seguimiento de Apps</string>
+
+    <!-- Tab titles -->
+    <string name="history">Historial</string>
+
+    <!-- Permission related -->
+    <string name="permission_required">Permiso Requerido</string>
+    <string name="permission_description">Para mostrar el historial de las aplicaciones que abres manualmente, necesitamos acceso a las estadísticas de uso. Solo se mostrarán las aplicaciones que tú abres, no las del sistema.</string>
+    <string name="grant_permission">Conceder Permiso</string>
+
+    <!-- Summary -->
+    <string name="user_apps_summary">Aplicaciones del Usuario</string>
+    <string name="total_time">Tiempo Total</string>
+    <string name="sessions_count">Sesiones</string>
+
+    <!-- Usage -->
+    <string name="user_opened_apps">Sesiones de Aplicaciones</string>
+    <string name="last_used">Última vez: %s</string>
+    <string name="usage_count">%dx</string>
+    <string name="no_data">No has abierto aplicaciones</string>
+    <string name="loading">Cargando historial...</string>
+
+    <!-- Time formats -->
+    <string name="hours_minutes">%dh %dm</string>
+    <string name="minutes_seconds">%dm %ds</string>
+    <string name="seconds">%ds</string>
+    <string name="less_than_minute">&lt; 1m</string>
+
+    <!-- Actions -->
+    <string name="refresh">Actualizar</string>
+    <string name="settings">Configuración</string>
+
+    <!-- Error messages -->
+    <string name="error_loading_data">Error al cargar el historial</string>
+    <string name="error_permission_denied">Permiso denegado. No se puede mostrar el historial de aplicaciones.</string>
+
+    <!-- New strings for app details -->
+    <string name="app_opened_at">Abierta a las: %s</string>
+    <string name="duration_label">Duración:</string>
+    <string name="date_label">Fecha:</string>
+    <string name="times_opened">veces abierta</string>
+</resources>

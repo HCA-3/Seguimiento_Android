@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dimensions for tablets (600dp and above) -->
+    <dimen name="margin_small">12dp</dimen>
+    <dimen name="margin_medium">24dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+
+    <dimen name="padding_small">12dp</dimen>
+    <dimen name="padding_medium">24dp</dimen>
+    <dimen name="padding_large">32dp</dimen>
+
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+
+    <dimen name="app_icon_size">64dp</dimen>
+    <dimen name="fab_margin">24dp</dimen>
+
+    <!-- Text sizes for tablets -->
+    <dimen name="text_size_small">14sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <dimen name="text_size_display">28sp</dimen>
+
+    <!-- Item heights for tablets -->
+    <dimen name="list_item_height">88dp</dimen>
+    <dimen name="toolbar_height">64dp</dimen>
+</resources>

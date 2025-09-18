@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GhostTextManager">
+    <option name="inputs">
+      <map>
+        <entry key="acomodemoslo: no quiero que aparezca cosas del sistema, solo debe aparecer la imgen del programa que se abrio a ha hora que se abrio y la fehca y por cuanto tiempo">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1758216430232" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="debe decir la aplicacion que se abrio a tal hora y ce cerro a la hora que se cerro,">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1758216972805" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="porque no aparecen las aplicaciones que se abren en el celular, se debe de actualizar siempre y mostrar todas las aplicaciones que se abren con  fecha y hora formato 12 horas">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1758216927351" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="quiero que hagas una aplicacion que sea para ver el historiasl de uso de las aplicaciones la hora que entra y la que sale y la fecha, debe de tener una interfaz agradable y que se adapte a la pantalla del celular">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1758215816181" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="solo debe de aparecer historial y np hoy y muestre las aplicaciones que abre el suario en el celular no las predeterminadas que esta usando el celular solo, solo las que abre el usuario">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1758216711879" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
