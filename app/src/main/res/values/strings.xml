@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Seguimiento de Apps</string>
+    <string name="app_logo">Logo de la aplicación</string>
+    <string name="login_subtitle">Control de uso de aplicaciones</string>
+    <string name="password_hint">Ingrese la contraseña</string>
+    <string name="login_button">ACCEDER</string>
+    <string name="empty_state_message">No hay registros disponibles.\nUse algunas aplicaciones y regrese aquí.</string>
+    <string name="clear_logs">Borrar Historial</string>
+    <string name="today_only">Solo Hoy</string>
+    <string name="all_days">Todos los Días</string>
+
+    <!-- Mensajes de la aplicación -->
+    <string name="password_incorrect">Contraseña incorrecta</string>
+    <string name="permission_required_title">Permisos Necesarios</string>
+    <string name="permission_required_message">Esta aplicación necesita acceso a las estadísticas de uso para funcionar. Por favor, active el permiso en la siguiente pantalla.</string>
+    <string name="configure">Configurar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="clear_logs_title">Borrar Historial</string>
+    <string name="clear_logs_message">¿Está seguro de que desea eliminar todos los registros?</string>
+    <string name="delete">Eliminar</string>
+
+    <!-- Estados de eventos -->
+    <string name="event_opened">ABIERTA</string>
+    <string name="event_closed">CERRADA</string>
+    <string name="event_unknown">DESCONOCIDO</string>
+
+    <!-- Servicio -->
+    <string name="service_title">Seguimiento Activo</string>
+    <string name="service_description">Monitoreando el uso de aplicaciones</string>
+
+    <!-- Accesibilidad -->
+    <string name="app_icon_description">Icono de la aplicación</string>
+    <string name="security_icon_description">Icono de seguridad</string>
+</resources>
