@@ -52,14 +52,14 @@ class AppSessionAdapter(
             if (session.endTime != null) {
                 tvCloseTime.text = "Cerrada: ${timeFormat.format(session.endTime)}"
             } else {
-                tvCloseTime.text = "Cerrada: Aún abierta"
+                tvCloseTime.text = "Aún abierta"
             }
 
             // Show duration
-            tvDuration.text = "Duración: ${session.getFormattedDuration()}"
+            tvDuration.text = "${session.getFormattedDuration()}"
 
             // Show date
-            tvDate.text = "Fecha: ${dateFormat.format(session.startTime)}"
+            tvDate.text = "${dateFormat.format(session.startTime)}"
 
             // Try to get app icon from package manager
             try {

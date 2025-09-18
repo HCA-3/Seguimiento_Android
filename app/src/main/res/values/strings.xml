@@ -6,7 +6,7 @@
 
     <!-- Permission related -->
     <string name="permission_required">Permiso Requerido</string>
-    <string name="permission_description">Para mostrar el historial de las aplicaciones que abres manualmente, necesitamos acceso a las estadísticas de uso. Solo se mostrarán las aplicaciones que tú abres, no las del sistema.</string>
+    <string name="permission_description">Para mostrar el historial de aplicaciones con fecha, hora y duración, necesitamos acceso a las estadísticas de uso.</string>
     <string name="grant_permission">Conceder Permiso</string>
 
     <!-- Summary -->
@@ -15,7 +15,7 @@
     <string name="sessions_count">Sesiones</string>
 
     <!-- Usage -->
-    <string name="user_opened_apps">Sesiones de Aplicaciones</string>
+    <string name="user_opened_apps">Historial de Aplicaciones</string>
     <string name="last_used">Última vez: %s</string>
     <string name="usage_count">%dx</string>
     <string name="no_data">No has abierto aplicaciones</string>

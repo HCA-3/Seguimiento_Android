@@ -27,8 +27,6 @@ class MainActivity : AppCompatActivity() {
     // UI Components
     private lateinit var permissionCard: MaterialCardView
     private lateinit var btnGrantPermission: MaterialButton
-    private lateinit var tvTotalTime: TextView
-    private lateinit var tvAppsUsed: TextView
     private lateinit var recyclerViewUsage: RecyclerView
     private lateinit var fabRefresh: FloatingActionButton
 
@@ -53,8 +51,6 @@ class MainActivity : AppCompatActivity() {
     private fun initViews() {
         permissionCard = findViewById(R.id.permissionCard)
         btnGrantPermission = findViewById(R.id.btnGrantPermission)
-        tvTotalTime = findViewById(R.id.tvTotalTime)
-        tvAppsUsed = findViewById(R.id.tvAppsUsed)
         recyclerViewUsage = findViewById(R.id.recyclerViewUsage)
         fabRefresh = findViewById(R.id.fabRefresh)
     }
@@ -90,14 +86,6 @@ class MainActivity : AppCompatActivity() {
 
         viewModel.appSessionsList.observe(this) { sessionsList ->
             adapter.submitList(sessionsList)
-        }
-
-        viewModel.totalUsageTime.observe(this) { totalTime ->
-            tvTotalTime.text = viewModel.formatDuration(totalTime)
-        }
-
-        viewModel.sessionsCount.observe(this) { count ->
-            tvAppsUsed.text = count.toString()
         }
 
         viewModel.isLoading.observe(this) { isLoading ->
