@@ -63,6 +63,18 @@
             </GhostTextMetaData>
           </value>
         </entry>
+        <entry key="solo quiero un historico de la aplicacion que se abrio y cerro dame la fehc y la hora de cada uno y por cuanto tiempo. si se abre otra aplicacion colocala como nueva y asi con todas">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1758217291782" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
       </map>
     </option>
   </component>
